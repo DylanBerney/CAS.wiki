@@ -2,32 +2,31 @@
 
 ## Srv-Docker
 
-Nom : Srv-Docker
-OS : Debian bulleseye 11
-Subnet : 10.10.10.0/24 (NAT)
-IP : 10.10.10.10
-Mask : 255.255.255.0
-Gateway : 10.10.10.2
-Name Server : 10.10.10.2
-Memory : 2Gb
-User : Dylan
-Services default : Openssh Server
+- Nom : Srv-Docker
+- OS : Debian bulleseye 11
+- Subnet : 10.10.10.0/24 (NAT)
+- IP : 10.10.10.10
+- Mask : 255.255.255.0
+- Gateway : 10.10.10.2
+- Name Server : 10.10.10.2
+- Memory : 2Gb
+- User : Dylan
+- Services default : Openssh Server
 
 # Cli-Windows
 
-Nom : Cli-Windows
-OS : Windows 10 education
-Subnet : 10.10.10.0/24 (NAT)
-IP : 10.10.10.11
-Mask : 255.255.255.0
-Gateway : 10.10.10.2
-Name Server : 10.10.10.2
-Memory : 2Gb
-User : Dylan
+- Nom : Cli-Windows
+- OS : Windows 10 education
+- Subnet : 10.10.10.0/24 (NAT)
+- IP : 10.10.10.11
+- Mask : 255.255.255.0
+- Gateway : 10.10.10.2
+- Name Server : 10.10.10.2
+- Memory : 2Gb
+- User : Dylan
 ## Sources pour la documentation :
 
-Install Docker on Debian : 
-https://docs.docker.com/engine/install/debian/
+Install Docker on Debian : https://docs.docker.com/engine/install/debian/
 # Installation de docker sur Srv-Docker
 
 Setup Docker's apt repository :
